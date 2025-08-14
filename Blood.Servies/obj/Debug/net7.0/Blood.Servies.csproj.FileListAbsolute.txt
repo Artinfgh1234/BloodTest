@@ -1,0 +1,15 @@
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.Servies\bin\Debug\net7.0\Blood.Servies.deps.json
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.Servies\bin\Debug\net7.0\Blood.Servies.dll
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.Servies\bin\Debug\net7.0\Blood.Servies.pdb
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.Servies\bin\Debug\net7.0\Blood.Entities.dll
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.Servies\bin\Debug\net7.0\Blood.Entities.pdb
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.Servies\obj\Debug\net7.0\Blood.Servies.csproj.AssemblyReference.cache
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.Servies\obj\Debug\net7.0\Blood.Servies.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.Servies\obj\Debug\net7.0\Blood.Servies.AssemblyInfoInputs.cache
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.Servies\obj\Debug\net7.0\Blood.Servies.AssemblyInfo.cs
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.Servies\obj\Debug\net7.0\Blood.Servies.csproj.CoreCompileInputs.cache
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.Servies\obj\Debug\net7.0\Blood.Servies.csproj.CopyComplete
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.Servies\obj\Debug\net7.0\Blood.Servies.dll
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.Servies\obj\Debug\net7.0\refint\Blood.Servies.dll
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.Servies\obj\Debug\net7.0\Blood.Servies.pdb
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.Servies\obj\Debug\net7.0\ref\Blood.Servies.dll

@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "0Y03PNFI98zaINXQfG8zfpckB116CrDw47OvLXPCozQ=",
+  "Source": "Blood.RestApi",
+  "BasePath": "_content/Blood.RestApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

@@ -1,0 +1,17 @@
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.EntityFrameWork\obj\Debug\net7.0\Blood.EntityFrameWork.csproj.AssemblyReference.cache
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.EntityFrameWork\obj\Debug\net7.0\Blood.EntityFrameWork.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.EntityFrameWork\obj\Debug\net7.0\Blood.EntityFrameWork.AssemblyInfoInputs.cache
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.EntityFrameWork\obj\Debug\net7.0\Blood.EntityFrameWork.AssemblyInfo.cs
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.EntityFrameWork\obj\Debug\net7.0\Blood.EntityFrameWork.csproj.CoreCompileInputs.cache
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.EntityFrameWork\bin\Debug\net7.0\Blood.EntityFrameWork.deps.json
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.EntityFrameWork\bin\Debug\net7.0\Blood.EntityFrameWork.dll
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.EntityFrameWork\bin\Debug\net7.0\Blood.EntityFrameWork.pdb
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.EntityFrameWork\bin\Debug\net7.0\Blood.Entities.dll
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.EntityFrameWork\bin\Debug\net7.0\Blood.Servies.dll
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.EntityFrameWork\bin\Debug\net7.0\Blood.Servies.pdb
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.EntityFrameWork\bin\Debug\net7.0\Blood.Entities.pdb
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.EntityFrameWork\obj\Debug\net7.0\Blood.EntityFrameWork.csproj.CopyComplete
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.EntityFrameWork\obj\Debug\net7.0\Blood.EntityFrameWork.dll
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.EntityFrameWork\obj\Debug\net7.0\refint\Blood.EntityFrameWork.dll
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.EntityFrameWork\obj\Debug\net7.0\Blood.EntityFrameWork.pdb
+C:\Users\Astive\Desktop\Archicets\BloodTest\Bloodtest\Blood.EntityFrameWork\obj\Debug\net7.0\ref\Blood.EntityFrameWork.dll

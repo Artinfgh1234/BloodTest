@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34221.43
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "01.Core", "01.Core", "{2F618663-FED2-4CA2-9C93-EA1D3EF4FB4F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "02.Infrasracher", "02.Infrasracher", "{549F9BDC-33E0-40BC-A592-0FBEC9D40DF8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "03.Peresentaion", "03.Peresentaion", "{F1C06195-6E4A-4E7C-A86F-D16BB79F595A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Blood.Entities", "Blood.Entities\Blood.Entities.csproj", "{383607D5-86C0-4728-9E08-3534739AB563}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Blood.Servies", "Blood.Servies\Blood.Servies.csproj", "{1EB78692-08C6-4DE2-90EE-22F48B4C3B02}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Blood.EntityFrameWork", "Blood.EntityFrameWork\Blood.EntityFrameWork.csproj", "{4C335717-C1F9-44B8-91E1-8360F31C936A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Migraion", "Migraion\Migraion.csproj", "{D98FA9E7-5710-4C04-96C1-FB7D1BB6AF2E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Blood.RestApi", "Blood.RestApi\Blood.RestApi.csproj", "{66BDFD06-9CBC-449D-AD66-667A7E708699}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{383607D5-86C0-4728-9E08-3534739AB563}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{383607D5-86C0-4728-9E08-3534739AB563}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{383607D5-86C0-4728-9E08-3534739AB563}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{383607D5-86C0-4728-9E08-3534739AB563}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1EB78692-08C6-4DE2-90EE-22F48B4C3B02}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1EB78692-08C6-4DE2-90EE-22F48B4C3B02}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1EB78692-08C6-4DE2-90EE-22F48B4C3B02}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1EB78692-08C6-4DE2-90EE-22F48B4C3B02}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4C335717-C1F9-44B8-91E1-8360F31C936A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4C335717-C1F9-44B8-91E1-8360F31C936A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4C335717-C1F9-44B8-91E1-8360F31C936A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4C335717-C1F9-44B8-91E1-8360F31C936A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D98FA9E7-5710-4C04-96C1-FB7D1BB6AF2E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D98FA9E7-5710-4C04-96C1-FB7D1BB6AF2E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D98FA9E7-5710-4C04-96C1-FB7D1BB6AF2E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D98FA9E7-5710-4C04-96C1-FB7D1BB6AF2E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{66BDFD06-9CBC-449D-AD66-667A7E708699}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{66BDFD06-9CBC-449D-AD66-667A7E708699}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{66BDFD06-9CBC-449D-AD66-667A7E708699}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{66BDFD06-9CBC-449D-AD66-667A7E708699}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{383607D5-86C0-4728-9E08-3534739AB563} = {2F618663-FED2-4CA2-9C93-EA1D3EF4FB4F}
+		{1EB78692-08C6-4DE2-90EE-22F48B4C3B02} = {2F618663-FED2-4CA2-9C93-EA1D3EF4FB4F}
+		{4C335717-C1F9-44B8-91E1-8360F31C936A} = {549F9BDC-33E0-40BC-A592-0FBEC9D40DF8}
+		{D98FA9E7-5710-4C04-96C1-FB7D1BB6AF2E} = {549F9BDC-33E0-40BC-A592-0FBEC9D40DF8}
+		{66BDFD06-9CBC-449D-AD66-667A7E708699} = {F1C06195-6E4A-4E7C-A86F-D16BB79F595A}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {72BDAEE4-C0CB-4ED8-B593-9C1F7B7B4FAE}
+	EndGlobalSection
+EndGlobal

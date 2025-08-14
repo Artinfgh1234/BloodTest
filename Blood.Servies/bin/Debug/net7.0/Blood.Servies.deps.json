@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v7.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v7.0": {
+      "Blood.Servies/1.0.0": {
+        "dependencies": {
+          "Blood.Entities": "1.0.0"
+        },
+        "runtime": {
+          "Blood.Servies.dll": {}
+        }
+      },
+      "Blood.Entities/1.0.0": {
+        "runtime": {
+          "Blood.Entities.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Blood.Servies/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Blood.Entities/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
